@@ -1,4 +1,4 @@
-# 
+# Leve PDF-XChange Editor scripts para Mac OS | VIP PDF-XChange Editor scripts para PC Windows. Com atualizações em tempo real e assinaturas digitais — otimizado para máximo desempenho em cada plataforma.
 
 
 
